@@ -1,0 +1,40 @@
+OOP FINAL REVIEWER — HOW TO SHARE
+=================================
+
+Option 1: Send the link
+-----------------------
+https://amagno2007-gif.github.io/oop-reviewer/
+
+Works in any modern browser. Progress is saved on each person's own device.
+
+
+Option 2: Send one file (works offline)
+---------------------------------------
+Send this file:
+OOP-Final-Reviewer.html
+
+Your friend just double-clicks it. It opens in Chrome, Edge, Firefox, or Safari.
+Everything is inside that one file: notes, quizzes, mock exams, flashcards,
+and code drills. No internet needed after they receive it.
+
+
+Where do I find the file?
+-------------------------
+In this folder, next to this text file. If you downloaded the whole project,
+the file is named OOP-Final-Reviewer.html.
+
+
+Quick start for your friend
+---------------------------
+1. Open the link or the HTML file.
+2. Read a module in Study notes.
+3. Take the module quiz.
+4. Use the cram sheet the night before.
+5. Take Mock Exam A under time.
+
+
+Notes
+-----
+- Scores are stored in the browser only. Nothing is uploaded.
+- To reset progress: My progress -> Reset everything.
+- To save a paper copy: Cram sheet -> Print / save PDF.

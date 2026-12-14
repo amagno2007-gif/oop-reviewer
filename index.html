@@ -1,0 +1,1872 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A complete, interactive OOP final exam reviewer for Python Modules 5–10: notes, 84 practice questions, mock exams, flashcards, and code-output drills.">
+<meta name="color-scheme" content="light dark">
+<title>OOP Final Exam Reviewer · Python Modules 5–10</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 1 4 17.5Z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20"/><path d="M8 6h8"/></symbol>
+  <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4.6 2.5c-.9.6-1.6 1.2-1.6 2.5"/><path d="M12 18h.01"/><circle cx="12" cy="12" r="9.5"/></symbol>
+  <symbol id="i-exam" viewBox="0 0 24 24"><path d="M8 3h8l4 4v14H4V3Z"/><path d="M15 3v5h5"/><path d="M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/><path d="M7 11h5M7 15h5"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V7M17 16v-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/><path d="M18 12h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3h11l-1.5 4L16 11H5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2 19 19M19 5l-2.8 2.8M7.8 16.2 5 19"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3.5c4 0 5 10 9 10H21"/><path d="m18 14 3 3-3 3"/><path d="M3 17h3.5c1.2 0 2.2-.9 3-2.2M14.5 9.2c.6-1 1.3-2.2 2.5-2.2H21"/><path d="m18 4 3 3-3 3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V3h8v3M6 6l1 15h10l1-15"/><path d="M10 10v7M14 10v7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.6 2.5 18a2 2 0 0 0 1.8 3h15.4a2 2 0 0 0 1.8-3L13.7 3.6a2 2 0 0 0-3.4 0Z"/><path d="M12 9v5M12 18h.01"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
+</svg>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#home" data-page-link="home">
+      <span class="brand-mark">&lt;<span>/</span>&gt;</span>
+      <span class="brand-text"><b>OOP Reviewer</b><small>Modules 5–10 · Python</small></span>
+    </a>
+
+    <div class="nav-label">Study</div>
+    <nav class="nav">
+      <button class="nav-btn active" data-page="home"><svg class="icon"><use href="#i-home"/></svg> Dashboard</button>
+      <button class="nav-btn" data-page="study"><svg class="icon"><use href="#i-book"/></svg> Study notes</button>
+      <div class="module-nav" id="module-nav">
+        <button class="nav-btn" data-module="m5" style="--mod-color:var(--m5)">Functions &amp; modules</button>
+        <button class="nav-btn" data-module="m6" style="--mod-color:var(--m6)">Intro to OOP</button>
+        <button class="nav-btn" data-module="m7" style="--mod-color:var(--m7)">Access &amp; properties</button>
+        <button class="nav-btn" data-module="m8" style="--mod-color:var(--m8)">Encapsulation &amp; inheritance</button>
+        <button class="nav-btn" data-module="m9" style="--mod-color:var(--m9)">Polymorphism &amp; abstraction</button>
+        <button class="nav-btn" data-module="m10" style="--mod-color:var(--m10)">Class relationships</button>
+      </div>
+
+      <div class="nav-label">Practice</div>
+      <button class="nav-btn" data-page="practice"><svg class="icon"><use href="#i-quiz"/></svg> Quizzes <span class="nav-count">6</span></button>
+      <button class="nav-btn" data-page="mock"><svg class="icon"><use href="#i-exam"/></svg> Mock exams <span class="nav-count">3</span></button>
+      <button class="nav-btn" data-page="cards"><svg class="icon"><use href="#i-cards"/></svg> Flashcards</button>
+      <button class="nav-btn" data-page="drills"><svg class="icon"><use href="#i-terminal"/></svg> Code drills</button>
+
+      <div class="nav-label">Finish</div>
+      <button class="nav-btn" data-page="cram"><svg class="icon"><use href="#i-bolt"/></svg> Cram sheet</button>
+      <button class="nav-btn" data-page="progress"><svg class="icon"><use href="#i-chart"/></svg> My progress</button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="side-note"><b>Exam tomorrow?</b> Start with the cram sheet, then take Mock Exam A. Review every miss.</div>
+      <div class="side-actions">
+        <button class="icon-btn" id="theme-toggle" title="Switch light/dark theme" aria-label="Switch theme"><svg class="icon"><use href="#i-moon"/></svg></button>
+        <button class="icon-btn" id="print-btn" title="Print or save as PDF" aria-label="Print or save as PDF"><svg class="icon"><use href="#i-print"/></svg></button>
+        <button class="icon-btn" id="share-btn" title="Share this reviewer" aria-label="Share this reviewer"><svg class="icon"><use href="#i-spark"/></svg></button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <div class="topbar-title"><b id="topbar-title">Dashboard</b><span id="topbar-sub">OOP final · Modules 5–10</span></div>
+      <div class="topbar-actions">
+        <span class="chip accent" id="readiness-chip" title="Your overall study readiness">Readiness 0%</span>
+        <button class="btn btn-sm btn-primary" id="quick-quiz"><svg class="icon"><use href="#i-bolt"/></svg> Quick 10</button>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+
+      <!-- ============ HOME ============ -->
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-inner">
+            <div class="eyebrow">Python · Modules 5–10 · Final exam</div>
+            <h1>Objects, classes, and <em>everything after</em>.</h1>
+            <p class="lead">A clearer, exam-focused reviewer for Functions, OOP basics, encapsulation, inheritance, polymorphism, abstraction, and class relationships — with 84 practice questions and three timed mock exams.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg" data-page="study">Open the reviewer <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+              <button class="btn btn-lg" data-page="mock"><svg class="icon"><use href="#i-exam"/></svg> Take a mock exam</button>
+              <button class="btn btn-lg btn-ghost" data-page="cram"><svg class="icon"><use href="#i-bolt"/></svg> Cram sheet</button>
+            </div>
+            <div class="hero-meta">
+              <span><svg class="icon"><use href="#i-check"/></svg> 6 modules</span>
+              <span><svg class="icon"><use href="#i-quiz"/></svg> 84-question bank</span>
+              <span><svg class="icon"><use href="#i-cards"/></svg> 48 flashcards</span>
+              <span><svg class="icon"><use href="#i-terminal"/></svg> 24 code drills</span>
+            </div>
+          </div>
+          <div class="code-float" aria-hidden="true">
+<span class="c-key">class</span> <span class="c-fn">Student</span>:<br>
+&nbsp;&nbsp;<span class="c-key">def</span> <span class="c-fn">__init__</span>(self, name):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;self.name = name<br>
+<br>
+s = <span class="c-fn">Student</span>(<span class="c-str">"Ana"</span>)<br>
+<span class="c-fn">print</span>(s.name)<br>
+<span class="c-out">Ana</span>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card"><b>6</b><span>Modules to master</span></div>
+          <div class="stat-card"><b>84</b><span>Unique practice questions</span></div>
+          <div class="stat-card"><b>3</b><span>Timed mock exams</span></div>
+          <div class="stat-card"><b>75%</b><span>Target score</span></div>
+        </div>
+
+        <div class="grid grid-2 mt-2" style="grid-template-columns:1.35fr 1fr">
+          <div class="card card-pad readiness-card">
+            <div class="ring" id="home-ring" style="--pct:0"><div class="ring-inner"><b id="home-ring-num">0%</b><span>ready</span></div></div>
+            <div>
+              <div class="split">
+                <div><h3 style="margin:0">Your exam readiness</h3><p class="small muted" style="margin:.15rem 0 0">Built from notes reviewed, quiz scores, cards mastered, and mock results.</p></div>
+                <button class="btn btn-sm btn-ghost" data-page="progress">Details <svg class="icon"><use href="#i-chevron"/></svg></button>
+              </div>
+              <div class="bars mt-2" id="home-bars"></div>
+            </div>
+          </div>
+          <div class="card card-pad">
+            <h3 style="margin-bottom:.2rem">Jump back in</h3>
+            <p class="small muted">Short on time? These give the biggest score bump per minute.</p>
+            <div class="grid mt-2" style="gap:.5rem">
+              <button class="btn btn-block" id="home-quick"><svg class="icon"><use href="#i-bolt"/></svg> Quick 10 · mixed questions</button>
+              <button class="btn btn-block" data-page="mock"><svg class="icon"><use href="#i-exam"/></svg> Mock Exam A · 40 items</button>
+              <button class="btn btn-block" data-page="cards"><svg class="icon"><use href="#i-cards"/></svg> Flashcards · 48 terms</button>
+              <button class="btn btn-block" data-page="drills"><svg class="icon"><use href="#i-terminal"/></svg> Predict the output</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="split mt-4 mb-2">
+          <div><div class="eyebrow">The big picture</div><h2 style="margin:0">Four pillars, one exam</h2></div>
+          <button class="btn btn-sm" data-page="study">Read the notes <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+        </div>
+        <div class="grid grid-4">
+          <div class="card card-pad card-hover" style="--mod-color:var(--m8);--mod-soft:var(--m8-soft)">
+            <div class="card-ico"><svg class="icon"><use href="#i-target"/></svg></div>
+            <h4 class="mt-2">Encapsulation</h4>
+            <p class="small muted mb-0"><b>Protect.</b> Keep data safe behind methods, private attributes, and validation.</p>
+          </div>
+          <div class="card card-pad card-hover" style="--mod-color:var(--m8);--mod-soft:var(--m8-soft)">
+            <div class="card-ico"><svg class="icon"><use href="#i-book"/></svg></div>
+            <h4 class="mt-2">Inheritance</h4>
+            <p class="small muted mb-0"><b>Reuse.</b> A child class gets the parent's attributes and methods, then extends or overrides them.</p>
+          </div>
+          <div class="card card-pad card-hover" style="--mod-color:var(--m9);--mod-soft:var(--m9-soft)">
+            <div class="card-ico"><svg class="icon"><use href="#i-shuffle"/></svg></div>
+            <h4 class="mt-2">Polymorphism</h4>
+            <p class="small muted mb-0"><b>Many forms.</b> One method call behaves differently depending on the object.</p>
+          </div>
+          <div class="card card-pad card-hover" style="--mod-color:var(--m9);--mod-soft:var(--m9-soft)">
+            <div class="card-ico"><svg class="icon"><use href="#i-compass"/></svg></div>
+            <h4 class="mt-2">Abstraction</h4>
+            <p class="small muted mb-0"><b>Hide.</b> Show <i>what</i> an object does; hide <i>how</i> it does it.</p>
+          </div>
+        </div>
+
+        <div class="split mt-4 mb-2">
+          <div><div class="eyebrow">Exam map</div><h2 style="margin:0">What to study, and how much it matters</h2></div>
+        </div>
+        <div class="card table-wrap" style="margin-top:0">
+          <table>
+            <thead><tr><th>Module</th><th>Topic</th><th>Priority</th><th>What you must be able to do</th><th></th></tr></thead>
+            <tbody>
+              <tr><td><b>5</b></td><td>Functions, Modules &amp; Packages</td><td><span class="priority">★★★</span></td><td>Trace arguments, scope, imports, and returns</td><td><button class="btn btn-sm" data-page="study" data-module="m5">Study</button></td></tr>
+              <tr><td><b>6</b></td><td>Introduction to OOP</td><td><span class="priority">★★★★★</span></td><td>Explain class, object, attributes, <code>__init__</code>, <code>self</code></td><td><button class="btn btn-sm" data-page="study" data-module="m6">Study</button></td></tr>
+              <tr><td><b>7</b></td><td>Access Modifiers &amp; Properties</td><td><span class="priority">★★★★★</span></td><td>Predict name mangling, getters, setters, validation errors</td><td><button class="btn btn-sm" data-page="study" data-module="m7">Study</button></td></tr>
+              <tr><td><b>8</b></td><td>Encapsulation &amp; Inheritance</td><td><span class="priority">★★★★★</span></td><td>Trace <code>super()</code>, overriding, and the four pillars</td><td><button class="btn btn-sm" data-page="study" data-module="m8">Study</button></td></tr>
+              <tr><td><b>9</b></td><td>Polymorphism &amp; Abstraction</td><td><span class="priority">★★★★★</span></td><td>Duck typing, dunders, ABCs, and abstract errors</td><td><button class="btn btn-sm" data-page="study" data-module="m9">Study</button></td></tr>
+              <tr><td><b>10</b></td><td>Class Relationships</td><td><span class="priority">★★★★</span></td><td>Identify association, aggregation, composition, dependency</td><td><button class="btn btn-sm" data-page="study" data-module="m10">Study</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid grid-3 mt-3">
+          <div class="card card-pad">
+            <div class="chip accent">Step 1</div>
+            <h3 class="mt-1">Read actively</h3>
+            <p class="small muted">Read one module, then close it and explain the definitions out loud. Use the “Exam trap” boxes — they are there for a reason.</p>
+          </div>
+          <div class="card card-pad">
+            <div class="chip accent">Step 2</div>
+            <h3 class="mt-1">Practice by module</h3>
+            <p class="small muted">Take the 10-question module quiz. Aim for 8/10 before moving on. Every answer has an explanation, even the ones you get right.</p>
+          </div>
+          <div class="card card-pad">
+            <div class="chip accent">Step 3</div>
+            <h3 class="mt-1">Simulate the exam</h3>
+            <p class="small muted">Take a timed mock with no feedback until the end. Then review every miss and redo the module quiz that covers it.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ STUDY ============ -->
+      <section class="page" id="page-study">
+        <div class="page-head">
+          <div><div class="eyebrow">Study notes</div><h1>Reviewer, rebuilt</h1><p>Clear definitions, correct code, predicted outputs, and the traps that show up in exams.</p></div>
+          <button class="btn btn-sm" data-page="cram"><svg class="icon"><use href="#i-bolt"/></svg> One-page cram</button>
+        </div>
+
+        <div class="module-tabs" role="tablist" aria-label="Modules">
+          <button class="module-tab active" data-module="m5" style="--mod-color:var(--m5)">M5 · Functions</button>
+          <button class="module-tab" data-module="m6" style="--mod-color:var(--m6)">M6 · OOP basics</button>
+          <button class="module-tab" data-module="m7" style="--mod-color:var(--m7)">M7 · Access</button>
+          <button class="module-tab" data-module="m8" style="--mod-color:var(--m8)">M8 · Inheritance</button>
+          <button class="module-tab" data-module="m9" style="--mod-color:var(--m9)">M9 · Polymorphism</button>
+          <button class="module-tab" data-module="m10" style="--mod-color:var(--m10)">M10 · Relationships</button>
+        </div>
+
+        <!-- MODULE 5 -->
+        <article class="module-view active" id="module-m5" data-module="m5" style="--mod-color:var(--m5);--mod-soft:var(--m5-soft)">
+          <div class="module-hero">
+            <div>
+              <div class="eyebrow">Module 5</div>
+              <h2>Functions, Modules &amp; Packages</h2>
+              <p>Write a block once, call it many times. A module is one <code>.py</code> file; a package is a folder of modules.</p>
+              <div class="module-meta"><span class="chip blue">★★★ study priority</span><span class="chip">8 sections</span><span class="chip">10-question quiz</span></div>
+            </div>
+            <div class="hero-badge"><b>05</b><span>Functions</span></div>
+            <span class="module-num">05</span>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.1</span><div><h3>Functions: the reusable block</h3><p>Definition, calling, and the difference between defining and running</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Function:</b> a named block of code that performs a specific task. You define it once and call it whenever you need it.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">def greet():
+    print("Hello, Python!")
+
+greet()</pre>
+                <pre class="output">Hello, Python!</pre>
+              </div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Exam trap</b><p>Defining a function does <i>not</i> run it. The code inside the function only executes when you <b>call</b> it with <code>greet()</code>.</p></div></div>
+              <h4>Keywords to recognize</h4>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Keyword</th><th>What it does</th></tr></thead>
+                <tbody>
+                  <tr><td><code>def</code></td><td>Defines a function</td></tr>
+                  <tr><td><code>return</code></td><td>Sends a value back to the caller</td></tr>
+                  <tr><td><code>print()</code></td><td>Displays a value; it does not send it back</td></tr>
+                  <tr><td><code>lambda</code></td><td>Creates a small anonymous function</td></tr>
+                  <tr><td><code>pass</code></td><td>A placeholder that does nothing</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.2</span><div><h3>Parameters vs. arguments</h3><p>The same value has two names depending on where it is</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Parameter:</b> the variable written inside the function definition. <b>Argument:</b> the actual value passed in when the function is called.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">def greet(name):      # name is a parameter
+    print("Hello", name)
+
+greet("Ana")          # "Ana" is an argument</pre>
+                <pre class="output">Hello Ana</pre>
+              </div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Memory hook</b><p><b>P</b>arameter = <b>P</b>laceholder in the definition. <b>A</b>rgument = <b>A</b>ctual value at the call.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.3</span><div><h3>The five argument types</h3><p>Positional, keyword, default, <code>*args</code>, and <code>**kwargs</code></p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Type</th><th>How it works</th><th>Example</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Positional</b></td><td>Values follow the order of the parameters</td><td><code>pet("dog", "Bantay")</code></td></tr>
+                  <tr><td><b>Keyword</b></td><td>Uses the parameter name; order does not matter</td><td><code>pet(name="Bantay", kind="dog")</code></td></tr>
+                  <tr><td><b>Default</b></td><td>Uses a fallback value when the argument is omitted</td><td><code>def coffee(size="medium")</code></td></tr>
+                  <tr><td><b><code>*args</code></b></td><td>Collects extra positional arguments into a <b>tuple</b></td><td><code>def total(*numbers)</code></td></tr>
+                  <tr><td><b><code>**kwargs</code></b></td><td>Collects extra keyword arguments into a <b>dictionary</b></td><td><code>def profile(**info)</code></td></tr>
+                </tbody>
+              </table></div>
+
+              <h4>*args becomes a tuple</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">def total(*numbers):
+    print(numbers)
+    return sum(numbers)
+
+print(total(1, 2, 3))</pre>
+                <pre class="output">(1, 2, 3)
+6</pre>
+              </div>
+
+              <h4>**kwargs becomes a dictionary</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">def profile(**info):
+    print(info)
+
+profile(name="Ana", age=20)</pre>
+                <pre class="output">{'name': 'Ana', 'age': 20}</pre>
+              </div>
+
+              <div class="callout tip"><svg class="icon"><use href="#i-check"/></svg><div><b>Order matters in the definition</b><p>A common valid order is <code>def f(a, b=2, *args, **kwargs):</code>. Required parameters come before default parameters, and <code>*args</code> comes before <code>**kwargs</code>.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Bonus trap: mutable default</b><p><code>def add(item, bag=[]):</code> reuses the <i>same</i> list on every call. Use <code>bag=None</code> and create a new list inside if you need a fresh one. This is a favorite “predict the output” trick.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.4</span><div><h3>Return vs. print</h3><p>One sends a value; the other only displays it</p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Return</th><th>Print</th></tr></thead>
+                <tbody>
+                  <tr><td>Sends a value back to the caller</td><td>Displays a value on screen</td></tr>
+                  <tr><td>The value can be stored and reused</td><td>The result is mainly for humans to read</td></tr>
+                  <tr><td>Ends the function immediately</td><td>Does not end the function</td></tr>
+                  <tr><td><code>result = add(5, 3)</code></td><td><code>print(add(5, 3))</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">def add(a, b):
+    return a + b
+
+result = add(5, 3)
+print(result)</pre>
+                <pre class="output">8</pre>
+              </div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Most-tested fact</b><p>If a function has no <code>return</code> statement, Python automatically returns <code>None</code>. <code>print()</code> itself also returns <code>None</code> — it only displays text.</p></div></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">def greet():
+    print("Hi")
+
+result = greet()
+print(result)</pre>
+                <pre class="output">Hi
+None</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.5</span><div><h3>Lambda functions</h3><p>A tiny anonymous function with one expression</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Lambda:</b> a small anonymous function that contains one expression and automatically returns its result.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">square = lambda x: x * x
+print(square(4))
+
+add = lambda a, b: a + b
+print(add(3, 7))</pre>
+                <pre class="output">16
+10</pre>
+              </div>
+              <div class="callout tip"><svg class="icon"><use href="#i-check"/></svg><div><b>When to use it</b><p>Use <code>lambda</code> for short throwaway operations, especially as a <code>key=</code> function: <code>sorted(words, key=lambda w: len(w))</code>. Use <code>def</code> when you need multiple statements, a docstring, or a clear name.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.6</span><div><h3>Scope and the LEGB rule</h3><p>How Python finds the name you just used</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>LEGB</b> is Python's name-search order: <b>Local → Enclosing → Global → Built-in</b>.</div>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Letter</th><th>Scope</th><th>Where it lives</th></tr></thead>
+                <tbody>
+                  <tr><td><b>L</b></td><td>Local</td><td>Inside the current function</td></tr>
+                  <tr><td><b>E</b></td><td>Enclosing</td><td>Inside an outer function (a nested function)</td></tr>
+                  <tr><td><b>G</b></td><td>Global</td><td>At the top level of the file</td></tr>
+                  <tr><td><b>B</b></td><td>Built-in</td><td>Names Python already provides, such as <code>len</code>, <code>print</code>, <code>sum</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">x = "global"
+
+def outer():
+    x = "enclosing"
+    def inner():
+        x = "local"
+        print(x)      # Local wins first
+    inner()
+    print(x)          # Enclosing
+
+outer()
+print(x)              # Global</pre>
+                <pre class="output">local
+enclosing
+global</pre>
+              </div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Exam trap</b><p>Assigning to a name inside a function makes it local for that entire function. If you read it before assigning, you can get <code>UnboundLocalError</code>. Use <code>global</code> or <code>nonlocal</code> only when the slides or problem explicitly require it.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.7</span><div><h3>Modules, imports, and the main guard</h3><p>One file can be reused by many programs</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Module:</b> a Python file (<code>.py</code>) containing functions, variables, and reusable code. <b>Package:</b> a folder containing multiple modules (and usually an <code>__init__.py</code>).</div>
+              <div class="table-wrap"><table>
+                <thead><tr><th>Import syntax</th><th>What it gives you</th></tr></thead>
+                <tbody>
+                  <tr><td><code>import mathtools</code></td><td>Imports the whole module; call <code>mathtools.add()</code></td></tr>
+                  <tr><td><code>import mathtools as mt</code></td><td>Same, with a shorter alias: <code>mt.add()</code></td></tr>
+                  <tr><td><code>from mathtools import add</code></td><td>Imports only <code>add</code>; call <code>add()</code></td></tr>
+                  <tr><td><code>from mathtools import add as plus</code></td><td>Imports <code>add</code> under the name <code>plus</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">if __name__ == "__main__":
+    print("Running directly")</pre>
+                <pre class="output">Running directly</pre>
+                <div class="code-caption"><b>Why:</b> When the file is executed directly, <code>__name__</code> is <code>"__main__"</code>. When the file is imported, <code>__name__</code> is the module's name, so this block is skipped.</div>
+              </div>
+              <h4>Package structure</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>folder</em></div>
+                <pre class="code">school/
+├── __init__.py
+├── students.py
+├── teachers.py
+└── grades/
+    ├── __init__.py
+    └── compute.py</pre>
+              </div>
+              <p class="small muted"><code>__init__.py</code> marks a folder as a package and runs when the package is first imported.</p>
+              <h4>pip commands</h4>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Command</th><th>Purpose</th></tr></thead>
+                <tbody>
+                  <tr><td><code>pip install requests</code></td><td>Install a package</td></tr>
+                  <tr><td><code>pip uninstall requests</code></td><td>Remove a package</td></tr>
+                  <tr><td><code>pip list</code></td><td>List installed packages</td></tr>
+                  <tr><td><code>pip show requests</code></td><td>Show package information</td></tr>
+                  <tr><td><code>pip install --upgrade requests</code></td><td>Upgrade a package</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+          </div>
+
+          <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Module 5 in one breath</b><p>Function = task. Module = one file. Package = folder of modules. Return sends; print displays. <code>*args</code> = tuple. <code>**kwargs</code> = dict. LEGB = Local, Enclosing, Global, Built-in.</p></div></div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">5.8</span><div><h3>Rapid recall</h3><p>Answer before opening</p></div></div>
+            <div class="note-body">
+              <details class="recall"><summary>What is the output of <code>def f(a, b=5): return a * b</code> then <code>print(f(3))</code>?</summary><div class="recall-body"><p><b>15.</b> <code>b</code> uses its default value of 5.</p></div></details>
+              <details class="recall"><summary>What type is inside <code>*args</code>? Inside <code>**kwargs</code>?</summary><div class="recall-body"><p><code>*args</code> is a <b>tuple</b>; <code>**kwargs</code> is a <b>dictionary</b>.</p></div></details>
+              <details class="recall"><summary>A function ends without a <code>return</code>. What does it return?</summary><div class="recall-body"><p><code>None</code>.</p></div></details>
+              <details class="recall"><summary>What does <code>if __name__ == "__main__":</code> protect?</summary><div class="recall-body"><p>Code that should run only when the file is executed directly, not when it is imported as a module.</p></div></details>
+            </div>
+          </div>
+
+          <div class="module-foot">
+            <div class="row">
+              <button class="btn btn-sm reviewed-btn" data-reviewed="m5"><svg class="icon"><use href="#i-check"/></svg> Mark module reviewed</button>
+              <button class="btn btn-sm" data-quiz="quiz-m5"><svg class="icon"><use href="#i-quiz"/></svg> Quiz me on Module 5</button>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm btn-ghost" data-module-nav="prev" disabled><svg class="icon"><use href="#i-arrow-left"/></svg> Previous</button>
+              <button class="btn btn-sm btn-primary" data-module-nav="next">Module 6 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 6 -->
+        <article class="module-view" id="module-m6" data-module="m6" style="--mod-color:var(--m6);--mod-soft:var(--m6-soft)">
+          <div class="module-hero">
+            <div>
+              <div class="eyebrow">Module 6</div>
+              <h2>Introduction to Object-Oriented Programming</h2>
+              <p>The foundation: classes are blueprints, objects are the real things, and <code>self</code> is how an object refers to itself.</p>
+              <div class="module-meta"><span class="chip violet">★★★★★ study priority</span><span class="chip">8 sections</span><span class="chip">10-question quiz</span></div>
+            </div>
+            <div class="hero-badge"><b>06</b><span>OOP basics</span></div>
+            <span class="module-num">06</span>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.1</span><div><h3>What is OOP?</h3><p>Organizing code around objects instead of around steps</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Object-Oriented Programming (OOP):</b> a programming approach that organizes code around objects. An object bundles <b>data</b> (attributes) with the <b>actions</b> that use that data (methods).</div>
+              <p>Think of a car. It <b>has</b> a color, brand, fuel level, and model. It <b>does</b> things: starts, accelerates, brakes, and stops.</p>
+              <div class="table-wrap"><table>
+                <thead><tr><th>HAS — attributes (data)</th><th>DOES — methods (actions)</th></tr></thead>
+                <tbody>
+                  <tr><td>color</td><td><code>start()</code></td></tr>
+                  <tr><td>brand</td><td><code>accelerate()</code></td></tr>
+                  <tr><td>fuel</td><td><code>brake()</code></td></tr>
+                  <tr><td>model</td><td><code>stop()</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Memory hook</b><p><b>Attribute = what it HAS.</b> <b>Method = what it DOES.</b> If the word ends in <code>()</code> and acts on the object, it is probably a method.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.2</span><div><h3>Procedural vs. object-oriented</h3><p>Both can solve the same problem; they organize it differently</p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Procedural programming</th><th>Object-oriented programming</th></tr></thead>
+                <tbody>
+                  <tr><td>Focuses on functions and steps</td><td>Focuses on objects</td></tr>
+                  <tr><td>Data and functions are separate</td><td>Data and methods are grouped together</td></tr>
+                  <tr><td>Good for small, straightforward programs</td><td>Good for larger systems with many related parts</td></tr>
+                  <tr><td>Reuse through functions</td><td>Reuse through classes, objects, and inheritance</td></tr>
+                </tbody>
+              </table></div>
+              <div class="grid grid-2">
+                <div class="code-wrap">
+                  <div class="code-top"><span></span><span></span><span></span><em>procedural</em></div>
+                  <pre class="code">def greet():
+    print("Hello")
+
+greet()</pre>
+                  <pre class="output">Hello</pre>
+                </div>
+                <div class="code-wrap">
+                  <div class="code-top"><span></span><span></span><span></span><em>OOP</em></div>
+                  <pre class="code">class Student:
+    def greet(self):
+        print("Hello")
+
+s = Student()
+s.greet()</pre>
+                  <pre class="output">Hello</pre>
+                </div>
+              </div>
+              <p class="small muted">In the OOP version, the behavior belongs to a <b>Student</b> object, and <code>self</code> connects the method to that object.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.3</span><div><h3>Class vs. object</h3><p>Blueprint vs. actual house</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Class:</b> a blueprint or template used to create objects. <b>Object:</b> a specific instance of a class. <b>Instance</b> is another word for object.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    name = "Ana"
+    age = 20
+
+student1 = Student()
+
+print(student1.name)</pre>
+                <pre class="output">Ana</pre>
+              </div>
+              <div class="callout tip"><svg class="icon"><use href="#i-check"/></svg><div><b>The blueprint analogy</b><p>A class is the house blueprint; an object is an actual house built from it. You can build many houses (objects) from one blueprint (class), and each has its own identity.</p></div></div>
+              <h4>Every object has three characteristics</h4>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Characteristic</th><th>Meaning</th><th>Example</th></tr></thead>
+                <tbody>
+                  <tr><td><b>State</b></td><td>The data stored in the object</td><td><code>student1.name</code> is <code>"Ana"</code></td></tr>
+                  <tr><td><b>Behavior</b></td><td>The actions the object can perform</td><td><code>student1.greet()</code></td></tr>
+                  <tr><td><b>Identity</b></td><td>What makes one object distinct from another</td><td><code>student1</code> is not <code>student2</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    pass
+
+student1 = Student()
+student2 = Student()
+
+print(student1 is student2)</pre>
+                <pre class="output">False</pre>
+              </div>
+              <p class="small muted">Both objects come from the same class, but they are separate instances with separate identities.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.4</span><div><h3>The constructor: <code>__init__</code></h3><p>The method that runs automatically when an object is born</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Constructor:</b> a special method that automatically runs when an object is created. In Python it is commonly written as <code>__init__()</code>. It initializes the object's attributes.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+student1 = Student("Ana", 20)
+
+print(student1.name)
+print(student1.age)</pre>
+                <pre class="output">Ana
+20</pre>
+              </div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Exam wording</b><p><code>__init__</code> is called automatically when you write <code>Student("Ana", 20)</code>. You do <b>not</b> call it yourself as <code>student1.__init__()</code> in normal code.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Trap</b><p><code>__init__</code> should not return a value. It initializes <code>self</code> and returns <code>None</code> implicitly. Returning anything else causes a <code>TypeError</code> when the object is created.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.5</span><div><h3>What is <code>self</code>?</h3><p>A reference to the current object</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b><code>self</code>:</b> the conventional name for the current object. When you call <code>student1.greet()</code>, Python automatically passes <code>student1</code> as <code>self</code>.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self, name):
+        self.name = name
+
+student1 = Student("Ana")
+student2 = Student("Ben")
+
+print(student1.name)
+print(student2.name)</pre>
+                <pre class="output">Ana
+Ben</pre>
+              </div>
+              <p><code>self.name</code> means “the <code>name</code> that belongs to <i>this particular object</i>.” Each object gets its own <code>name</code> attribute.</p>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Two classic errors</b><p>Forgetting <code>self</code> in the method definition causes <code>TypeError: ... takes 0 positional arguments but 1 was given</code>. Calling <code>student1.greet</code> without parentheses gives you the method object; call <code>student1.greet()</code> to run it.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.6</span><div><h3>Instance attributes vs. class attributes</h3><p>The most common “output prediction” trap in Module 6</p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Instance attribute</th><th>Class attribute</th></tr></thead>
+                <tbody>
+                  <tr><td>Belongs to one object</td><td>Belongs to the class</td></tr>
+                  <tr><td>Usually created inside <code>__init__</code> with <code>self.name</code></td><td>Defined directly inside the class body, e.g. <code>school = "ABC"</code></td></tr>
+                  <tr><td>Can differ from object to object</td><td>Shared by all instances unless an instance shadows it</td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    school = "ABC University"
+
+    def __init__(self, name):
+        self.name = name
+
+s1 = Student("Ana")
+s2 = Student("Ben")
+
+print(s1.name)
+print(s2.name)
+print(s1.school)
+print(s2.school)</pre>
+                <pre class="output">Ana
+Ben
+ABC University
+ABC University</pre>
+              </div>
+              <h4>Shadowing: assigning through one object</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">s1.school = "XYZ College"
+
+print(s1.school)      # instance attribute wins
+print(s2.school)      # still uses the class attribute
+print(Student.school) # class attribute is unchanged</pre>
+                <pre class="output">XYZ College
+ABC University
+ABC University</pre>
+              </div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Mutable class attribute trap</b><p>If the class attribute is a list, mutating it through one object changes the shared list for every object: <code>s1.tags.append("honor")</code> also changes <code>s2.tags</code>. Create mutable data in <code>__init__</code> when each object needs its own copy.</p></div></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    tags = []
+
+s1 = Student()
+s2 = Student()
+
+s1.tags.append("honor")
+print(s2.tags)</pre>
+                <pre class="output">['honor']</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.7</span><div><h3>Instance methods</h3><p>Behavior that belongs to the object</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Method:</b> a function defined inside a class. An <b>instance method</b> takes <code>self</code> as its first parameter and works with that object's data.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self, name, course):
+        self.name = name
+        self.course = course
+
+    def introduce(self):
+        print("I am", self.name, "and I study", self.course)
+
+s = Student("Ana", "BSIT")
+s.introduce()</pre>
+                <pre class="output">I am Ana and I study BSIT</pre>
+              </div>
+              <p class="small muted">When Python runs <code>s.introduce()</code>, it effectively calls <code>Student.introduce(s)</code>. That is why <code>self</code> is required even though you do not pass it explicitly.</p>
+            </div>
+          </div>
+
+          <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Module 6 must-memorize</b><p>OOP organizes around objects. Class = blueprint. Object = instance. Attribute = data. Method = action. Constructor = <code>__init__</code>. <code>self</code> = current object. State = data. Behavior = actions. Identity = uniqueness.</p></div></div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">6.8</span><div><h3>Rapid recall</h3><p>Cover the answer, then check</p></div></div>
+            <div class="note-body">
+              <details class="recall"><summary>Is <code>school = "ABC"</code> inside a class an instance attribute or a class attribute?</summary><div class="recall-body"><p>A <b>class attribute</b>. It is defined directly in the class body, outside <code>__init__</code>, and is shared by instances until shadowed.</p></div></details>
+              <details class="recall"><summary>What does <code>self</code> refer to in <code>def greet(self):</code>?</summary><div class="recall-body"><p>The <b>current object</b> calling the method.</p></div></details>
+              <details class="recall"><summary>What happens if a function in a class forgets <code>self</code>?</summary><div class="recall-body"><p>Calling it on an instance passes the instance automatically, and Python raises a <code>TypeError</code> because the method accepts no arguments.</p></div></details>
+              <details class="recall"><summary>Do two objects from the same class share the same identity?</summary><div class="recall-body"><p>No. They share the class blueprint but are separate instances; <code>obj1 is obj2</code> is <code>False</code>.</p></div></details>
+            </div>
+          </div>
+
+          <div class="module-foot">
+            <div class="row">
+              <button class="btn btn-sm reviewed-btn" data-reviewed="m6"><svg class="icon"><use href="#i-check"/></svg> Mark module reviewed</button>
+              <button class="btn btn-sm" data-quiz="quiz-m6"><svg class="icon"><use href="#i-quiz"/></svg> Quiz me on Module 6</button>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm btn-ghost" data-module-nav="prev"><svg class="icon"><use href="#i-arrow-left"/></svg> Module 5</button>
+              <button class="btn btn-sm btn-primary" data-module-nav="next">Module 7 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 7 -->
+        <article class="module-view" id="module-m7" data-module="m7" style="--mod-color:var(--m7);--mod-soft:var(--m7-soft)">
+          <div class="module-hero">
+            <div>
+              <div class="eyebrow">Module 7</div>
+              <h2>Access Modifiers &amp; Properties</h2>
+              <p>Python does not lock attributes. It uses naming conventions, name mangling, and properties to control <i>intended</i> access.</p>
+              <div class="module-meta"><span class="chip rose">★★★★★ study priority</span><span class="chip">8 sections</span><span class="chip">10-question quiz</span></div>
+            </div>
+            <div class="hero-badge"><b>07</b><span>Access</span></div>
+            <span class="module-num">07</span>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.1</span><div><h3>The three access levels</h3><p>Public, protected, and private — all shown by underscores</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Access modifier:</b> a convention that indicates how an attribute or method is intended to be accessed.</div>
+              <div class="table-wrap"><table>
+                <thead><tr><th>Type</th><th>Syntax</th><th>Meaning</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Public</b></td><td><code>self.name</code></td><td>Can be accessed from anywhere</td></tr>
+                  <tr><td><b>Protected</b></td><td><code>self._name</code></td><td>Intended for internal use; Python still allows access</td></tr>
+                  <tr><td><b>Private</b></td><td><code>self.__name</code></td><td>Renamed by name mangling; not directly accessible as <code>__name</code> outside</td></tr>
+                </tbody>
+              </table></div>
+              <h4>Public</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self.name = "Ana"
+
+s = Student()
+print(s.name)</pre>
+                <pre class="output">Ana</pre>
+              </div>
+              <p class="small muted">A public attribute has no leading underscore and is freely accessible from outside the class.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.2</span><div><h3>Protected by convention</h3><p>One underscore says “please don't touch” — but Python will not stop you</p></div></div>
+            <div class="note-body">
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self._grade = 95
+
+s = Student()
+print(s._grade)</pre>
+                <pre class="output">95</pre>
+              </div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Exam point</b><p><code>_grade</code> is <b>protected by convention</b>. Python still allows <code>s._grade</code>. The underscore is a warning to other programmers, not a security lock.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.3</span><div><h3>Private attributes and name mangling</h3><p>Why <code>s.__id</code> raises an error — and where it actually went</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Name mangling:</b> the process of renaming a private attribute by adding the class name before it. <code>self.__id</code> inside <code>Student</code> becomes <code>self._Student__id</code>.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self.__id = 101
+
+s = Student()
+
+print(s.__id)</pre>
+                <pre class="output">AttributeError</pre>
+                <div class="code-caption"><b>Why:</b> The attribute was renamed to <code>_Student__id</code>. The name <code>__id</code> no longer exists on the object.</div>
+              </div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self.__id = 101
+
+s = Student()
+print(s._Student__id)</pre>
+                <pre class="output">101</pre>
+              </div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Not real security</b><p>Name mangling prevents <i>accidental</i> access; it does not make data impossible to reach. A determined programmer can still use <code>_Student__id</code>. Names beginning and ending with double underscores, such as <code>__str__</code>, are <b>not</b> mangled.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.4</span><div><h3>Properties: getters</h3><p>Make a method read like an attribute</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Property:</b> a method that can be accessed like an attribute. A <b>getter</b> reads a value; a <b>setter</b> changes a value, usually with validation.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self._grade = 95
+
+    @property
+    def grade(self):
+        return self._grade
+
+s = Student()
+print(s.grade)</pre>
+                <pre class="output">95</pre>
+              </div>
+              <div class="callout tip"><svg class="icon"><use href="#i-check"/></svg><div><b>Read it like data</b><p>Use <code>s.grade</code>, <b>not</b> <code>s.grade()</code>. The <code>@property</code> decorator turns the method into an attribute-style access.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.5</span><div><h3>Properties: setters and validation</h3><p>Control what values are allowed in</p></div></div>
+            <div class="note-body">
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self._grade = 0
+
+    @property
+    def grade(self):
+        return self._grade
+
+    @grade.setter
+    def grade(self, value):
+        if 0 &lt;= value &lt;= 100:
+            self._grade = value
+        else:
+            raise ValueError("Invalid grade")
+
+s = Student()
+s.grade = 95
+print(s.grade)</pre>
+                <pre class="output">95</pre>
+              </div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">s.grade = 150</pre>
+                <pre class="output">ValueError: Invalid grade</pre>
+              </div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Two setter traps</b><p>(1) The setter must be decorated with <code>@grade.setter</code>, and the method name must match the property. (2) Inside the setter, assign to the backing field <code>self._grade</code>, never <code>self.grade</code> — otherwise the setter calls itself recursively.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.6</span><div><h3>Read-only and computed properties</h3><p>Getters without setters</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Read-only property:</b> a property with a getter but no setter. You can read it, but assigning to it raises <code>AttributeError</code>.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self):
+        self.__grade = 95
+
+    @property
+    def grade(self):
+        return self.__grade
+
+s = Student()
+print(s.grade)
+s.grade = 100</pre>
+                <pre class="output">95
+AttributeError</pre>
+              </div>
+              <p>A computed property calculates its value from other attributes and is naturally read-only:</p>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    @property
+    def area(self):
+        return self.width * self.height
+
+r = Rectangle(3, 4)
+print(r.area)</pre>
+                <pre class="output">12</pre>
+              </div>
+              <p class="small muted">There is no <code>area</code> attribute stored on the object; the getter computes <code>width * height</code> every time you read it.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.7</span><div><h3>The exam answer: <code>_name</code> vs. <code>__name</code></h3><p>Write this exactly, then add an example</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Difference:</b> <code>_name</code> is <b>protected by convention</b> — Python still allows outside access. <code>__name</code> is <b>private</b> — Python applies <b>name mangling</b>, renaming it to <code>_ClassName__name</code>, so direct outside access as <code>obj.__name</code> fails.</div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Full-credit wording</b><p>“A single underscore marks an attribute as protected by convention, but it is still accessible. A double underscore triggers name mangling, so the attribute is stored under <code>_Class__attribute</code> and cannot be accessed using its original name from outside the class.”</p></div></div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Module 7 in one breath</b><p>One underscore = polite warning. Two underscores = renamed. <code>@property</code> = getter. <code>@name.setter</code> = controlled write. No setter = read-only. Validation failure = <code>ValueError</code>; read-only assignment = <code>AttributeError</code>.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">7.8</span><div><h3>Rapid recall</h3><p>These are identification-question favorites</p></div></div>
+            <div class="note-body">
+              <details class="recall"><summary>What is the mangled name of <code>self.__balance</code> inside <code>BankAccount</code>?</summary><div class="recall-body"><p><code>self._BankAccount__balance</code>.</p></div></details>
+              <details class="recall"><summary>What happens when you assign to a property that has a getter but no setter?</summary><div class="recall-body"><p><code>AttributeError</code> — the property is read-only.</p></div></details>
+              <details class="recall"><summary>What decorator creates the setter for a property named <code>grade</code>?</summary><div class="recall-body"><p><code>@grade.setter</code>.</p></div></details>
+              <details class="recall"><summary>Why use a property instead of a public attribute?</summary><div class="recall-body"><p>To validate changes, protect data, create read-only or computed values, and change the internal implementation without changing the outside interface.</p></div></details>
+            </div>
+          </div>
+
+          <div class="module-foot">
+            <div class="row">
+              <button class="btn btn-sm reviewed-btn" data-reviewed="m7"><svg class="icon"><use href="#i-check"/></svg> Mark module reviewed</button>
+              <button class="btn btn-sm" data-quiz="quiz-m7"><svg class="icon"><use href="#i-quiz"/></svg> Quiz me on Module 7</button>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm btn-ghost" data-module-nav="prev"><svg class="icon"><use href="#i-arrow-left"/></svg> Module 6</button>
+              <button class="btn btn-sm btn-primary" data-module-nav="next">Module 8 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 8 -->
+        <article class="module-view" id="module-m8" data-module="m8" style="--mod-color:var(--m8);--mod-soft:var(--m8-soft)">
+          <div class="module-hero">
+            <div>
+              <div class="eyebrow">Module 8</div>
+              <h2>Encapsulation &amp; Inheritance</h2>
+              <p>Two pillars in one module: protect the data inside an object, then reuse a class by building a more specific child.</p>
+              <div class="module-meta"><span class="chip green">★★★★★ study priority</span><span class="chip">7 sections</span><span class="chip">10-question quiz</span></div>
+            </div>
+            <div class="hero-badge"><b>08</b><span>Pillars</span></div>
+            <span class="module-num">08</span>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.1</span><div><h3>Encapsulation: protect the data</h3><p>Bundle data and methods, and control how the data changes</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Encapsulation:</b> the process of combining data and methods inside a class while protecting the object's internal data from direct outside access.</div>
+              <p>Think of an ATM. You can deposit, withdraw, and check your balance. You cannot open the machine and grab the cash directly. The buttons are the public interface; the vault is the protected data.</p>
+              <h4>Why use encapsulation?</h4>
+              <div class="grid grid-3">
+                <div class="cram-box"><h3>Validation</h3><p>Reject invalid values before they enter the object.</p></div>
+                <div class="cram-box"><h3>Safety</h3><p>Prevent accidental changes to internal data.</p></div>
+                <div class="cram-box"><h3>Freedom to change</h3><p>Improve the internals without breaking outside code.</p></div>
+              </div>
+              <div class="code-wrap mt-2">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class BankAccount:
+    def __init__(self, balance):
+        self.__balance = balance
+
+    def deposit(self, amount):
+        if amount &lt;= 0:
+            return "Invalid amount"
+        self.__balance += amount
+
+    @property
+    def balance(self):
+        return self.__balance
+
+account = BankAccount(1000)
+account.deposit(500)
+print(account.balance)</pre>
+                <pre class="output">1500</pre>
+              </div>
+              <p><code>__balance</code> is private, <code>deposit()</code> controls changes, and <code>@property</code> lets outsiders read the balance without changing it directly.</p>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Encapsulation = protecting data.</b><p>In Python, this is mostly a design convention: private attributes are name-mangled, not truly locked. Combine private data with public methods and validation for real protection.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.2</span><div><h3>Inheritance: reuse a class</h3><p>A child acquires the parent's attributes and methods</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Inheritance:</b> a mechanism that allows a new class to acquire the attributes and methods of an existing class. The child can reuse, extend, or override the parent's behavior.</div>
+              <p>A jeepney <b>is a</b> vehicle. A car <b>is a</b> vehicle. A bus <b>is a</b> vehicle. The general class is <b>Vehicle</b>; the specific classes are <b>Jeepney</b>, <b>Car</b>, and <b>Bus</b>.</p>
+              <div class="table-wrap"><table>
+                <thead><tr><th>Parent class</th><th>Child class</th></tr></thead>
+                <tbody>
+                  <tr><td>Also called base class</td><td>Also called derived class</td></tr>
+                  <tr><td>Also called superclass</td><td>Also called subclass</td></tr>
+                  <tr><td>General class</td><td>Specific class</td></tr>
+                  <tr><td>Provides shared attributes and methods</td><td>Inherits and extends the parent's features</td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Parent:
+    def greet(self):
+        print("Hello from Parent")
+
+class Child(Parent):
+    pass
+
+obj = Child()
+obj.greet()</pre>
+                <pre class="output">Hello from Parent</pre>
+              </div>
+              <p class="small muted"><code>pass</code> means “add nothing else.” <code>Child</code> still inherits everything from <code>Parent</code>, so <code>greet()</code> works.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.3</span><div><h3><code>super()</code> and the parent constructor</h3><p>Run the parent's setup before the child's setup</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b><code>super()</code>:</b> a built-in function that lets a child class access methods from its parent class, including the parent constructor.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Animal:
+    def __init__(self):
+        print("Animal created")
+
+class Dog(Animal):
+    def __init__(self):
+        super().__init__()
+        print("Dog created")
+
+d = Dog()</pre>
+                <pre class="output">Animal created
+Dog created</pre>
+              </div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Order matters</b><p><code>super().__init__()</code> calls the parent's constructor. Put it before the child's own initialization when the child needs the parent's attributes to exist first.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Trap</b><p>If the child defines its own <code>__init__</code> and forgets <code>super().__init__()</code>, the parent's setup never runs. The child may be missing attributes that the parent would have created.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.4</span><div><h3>Method overriding: replace or extend</h3><p>The child can make a method behave differently</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Method overriding:</b> when a child class defines its own version of a method that already exists in the parent class. The child's version is used for child objects.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Animal:
+    def sound(self):
+        print("Animal sound")
+
+class Dog(Animal):
+    def sound(self):
+        print("Bark")
+
+d = Dog()
+d.sound()</pre>
+                <pre class="output">Bark</pre>
+              </div>
+              <h4>Replace vs. extend</h4>
+              <div class="table-wrap"><table>
+                <thead><tr><th>Replace</th><th>Extend</th></tr></thead>
+                <tbody>
+                  <tr><td>Completely replaces the parent's behavior</td><td>Reuses the parent's behavior and adds something</td></tr>
+                  <tr><td>Does not need <code>super()</code></td><td>Usually uses <code>super()</code></td></tr>
+                  <tr><td><code>print("Bark")</code></td><td><code>super().sound()</code> then <code>print("Bark")</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Animal:
+    def sound(self):
+        print("Animal sound")
+
+class Dog(Animal):
+    def sound(self):
+        super().sound()
+        print("Bark")
+
+d = Dog()
+d.sound()</pre>
+                <pre class="output">Animal sound
+Bark</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.5</span><div><h3>Inheritance in practice</h3><p>Add attributes, add methods, and check relationships</p></div></div>
+            <div class="note-body">
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def eat(self):
+        print(self.name, "is eating")
+
+class Dog(Animal):
+    def __init__(self, name, breed):
+        super().__init__(name)
+        self.breed = breed
+
+    def bark(self):
+        print(self.name, "says woof")
+
+d = Dog("Bantay", "Aspin")
+d.eat()
+d.bark()
+print(d.breed)</pre>
+                <pre class="output">Bantay is eating
+Bantay says woof
+Aspin</pre>
+              </div>
+              <p><code>Dog</code> reuses <code>name</code> and <code>eat()</code> from <code>Animal</code>, adds <code>breed</code> and <code>bark()</code>, and calls the parent constructor with <code>super().__init__(name)</code>.</p>
+              <h4>Types of inheritance (bonus)</h4>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Type</th><th>Meaning</th><th>Example</th></tr></thead>
+                <tbody>
+                  <tr><td>Single</td><td>One parent, one child</td><td><code>class Dog(Animal)</code></td></tr>
+                  <tr><td>Multilevel</td><td>Child becomes a parent</td><td><code>Animal → Dog → Puppy</code></td></tr>
+                  <tr><td>Hierarchical</td><td>One parent, many children</td><td><code>Animal → Dog, Cat, Bird</code></td></tr>
+                  <tr><td>Multiple</td><td>A class inherits from more than one parent</td><td><code>class Duck(Animal, Swimmer)</code></td></tr>
+                </tbody>
+              </table></div>
+              <p class="small muted">With multiple inheritance, Python follows the <b>MRO</b> (Method Resolution Order) to decide which parent method wins. For this exam, focus on single inheritance and <code>super()</code>.</p>
+              <h4>Useful checks</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">d = Dog("Bantay", "Aspin")
+
+print(isinstance(d, Dog))
+print(isinstance(d, Animal))
+print(issubclass(Dog, Animal))</pre>
+                <pre class="output">True
+True
+True</pre>
+              </div>
+              <p class="small muted"><code>isinstance()</code> checks an object; <code>issubclass()</code> checks a class.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.6</span><div><h3>The four pillars of OOP</h3><p>Memorize this table cold</p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Pillar</th><th>Meaning</th><th>Main purpose</th><th>Memory word</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Encapsulation</b></td><td>Bundle data and control access</td><td>Data protection</td><td>Protect</td></tr>
+                  <tr><td><b>Abstraction</b></td><td>Hide implementation details</td><td>Simplification</td><td>Hide</td></tr>
+                  <tr><td><b>Inheritance</b></td><td>Reuse an existing class</td><td>Code reusability</td><td>Reuse</td></tr>
+                  <tr><td><b>Polymorphism</b></td><td>Same call, many behaviors</td><td>Flexibility</td><td>Many forms</td></tr>
+                </tbody>
+              </table></div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Say it out loud</b><p>Encapsulation = <b>protect</b>. Abstraction = <b>hide</b>. Inheritance = <b>reuse</b>. Polymorphism = <b>many forms</b>.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Encapsulation vs. abstraction</b><p>Encapsulation is about <b>protecting data</b> (private attributes, getters, validation). Abstraction is about <b>hiding complexity</b> (abstract classes, a simple public interface). They work together, but they are not the same pillar.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">8.7</span><div><h3>Exam traps and rapid recall</h3><p>Read these twice</p></div></div>
+            <div class="note-body">
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Private attributes are not inherited by name</b><p>If a parent has <code>self.__secret</code>, it is mangled to <code>_Parent__secret</code>. Writing <code>self.__secret</code> inside the child looks for <code>_Child__secret</code> and raises <code>AttributeError</code>. Use a protected attribute or a parent method instead.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Overriding is not overloading</b><p>Overriding = child redefines a parent method with the same name. Overloading (multiple methods with the same name but different parameters) is not the same concept; Python does not support traditional method overloading.</p></div></div>
+              <details class="recall"><summary>Which class is the superclass: <code>Animal</code> or <code>Dog</code> in <code>class Dog(Animal)</code>?</summary><div class="recall-body"><p><code>Animal</code> is the superclass/parent; <code>Dog</code> is the subclass/child.</p></div></details>
+              <details class="recall"><summary>What does <code>super().__init__()</code> do?</summary><div class="recall-body"><p>Calls the parent class's constructor so its attributes are initialized.</p></div></details>
+              <details class="recall"><summary>What is the output if a child overrides <code>sound()</code> and the code calls <code>child.sound()</code>?</summary><div class="recall-body"><p>The child's version runs. If it calls <code>super().sound()</code>, the parent's version runs too.</p></div></details>
+              <details class="recall"><summary>Name the four pillars and their one-word purposes.</summary><div class="recall-body"><p>Encapsulation — protect; Abstraction — hide; Inheritance — reuse; Polymorphism — many forms.</p></div></details>
+            </div>
+          </div>
+
+          <div class="module-foot">
+            <div class="row">
+              <button class="btn btn-sm reviewed-btn" data-reviewed="m8"><svg class="icon"><use href="#i-check"/></svg> Mark module reviewed</button>
+              <button class="btn btn-sm" data-quiz="quiz-m8"><svg class="icon"><use href="#i-quiz"/></svg> Quiz me on Module 8</button>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm btn-ghost" data-module-nav="prev"><svg class="icon"><use href="#i-arrow-left"/></svg> Module 7</button>
+              <button class="btn btn-sm btn-primary" data-module-nav="next">Module 9 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 9 -->
+        <article class="module-view" id="module-m9" data-module="m9" style="--mod-color:var(--m9);--mod-soft:var(--m9-soft)">
+          <div class="module-hero">
+            <div>
+              <div class="eyebrow">Module 9</div>
+              <h2>Polymorphism &amp; Abstraction</h2>
+              <p>The last two pillars: one call can behave differently for different objects, and an abstract class can define a contract without doing the work itself.</p>
+              <div class="module-meta"><span class="chip amber">★★★★★ study priority</span><span class="chip">7 sections</span><span class="chip">10-question quiz</span></div>
+            </div>
+            <div class="hero-badge"><b>09</b><span>Many forms</span></div>
+            <span class="module-num">09</span>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.1</span><div><h3>Polymorphism: one call, many forms</h3><p>The same method name can produce different behavior</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Polymorphism:</b> “many forms.” The same method call can produce different behaviors depending on the object that receives it.</div>
+              <p>Different vehicles calculate fares differently, but the program can still call <code>vehicle.fare(6)</code>. The object decides what happens.</p>
+              <h4>Route 1: method overriding</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Animal:
+    def sound(self):
+        print("Animal sound")
+
+class Cat(Animal):
+    def sound(self):
+        print("Meow")
+
+class Dog(Animal):
+    def sound(self):
+        print("Bark")
+
+animals = [Cat(), Dog()]
+
+for animal in animals:
+    animal.sound()</pre>
+                <pre class="output">Meow
+Bark</pre>
+              </div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>Why this is polymorphism</b><p>The loop calls the <i>same</i> method, <code>animal.sound()</code>. Each object supplies its own version. That is “one call, many forms.”</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.2</span><div><h3>Duck typing</h3><p>No shared parent required</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Duck typing:</b> an object can be used based on the methods it provides, without requiring it to belong to a particular parent class.</div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>The saying</b><p>“If it walks like a duck and quacks like a duck, it is a duck.” In Python, if the object has the method the code calls, it can be used.</p></div></div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Dog:
+    def sound(self):
+        print("Bark")
+
+class Cat:
+    def sound(self):
+        print("Meow")
+
+def make_sound(animal):
+    animal.sound()
+
+make_sound(Dog())
+make_sound(Cat())</pre>
+                <pre class="output">Bark
+Meow</pre>
+              </div>
+              <p><code>Dog</code> and <code>Cat</code> do not inherit from a common parent. They just both provide <code>sound()</code>. That is enough for <code>make_sound()</code>.</p>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Trap</b><p>Duck typing is about <b>behavior</b>, not ancestry. If the object lacks the method, Python raises <code>AttributeError</code> at the moment the method is called.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.3</span><div><h3>Operator overloading and dunder methods</h3><p>Give built-in operators meaning for your own objects</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Operator overloading:</b> defining how operators such as <code>+</code> and <code>==</code> work with custom objects. It is done with special <b>dunder</b> (double-underscore) methods.</div>
+              <div class="table-wrap"><table>
+                <thead><tr><th>Dunder method</th><th>Purpose</th></tr></thead>
+                <tbody>
+                  <tr><td><code>__init__</code></td><td>Initializes an object</td></tr>
+                  <tr><td><code>__str__</code></td><td>Controls the text displayed by <code>print()</code></td></tr>
+                  <tr><td><code>__add__</code></td><td>Defines the <code>+</code> operator</td></tr>
+                  <tr><td><code>__eq__</code></td><td>Defines the <code>==</code> operator</td></tr>
+                  <tr><td><code>__len__</code></td><td>Defines the behavior of <code>len()</code></td></tr>
+                </tbody>
+              </table></div>
+              <h4><code>__add__</code>: the <code>+</code> operator</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Number:
+    def __init__(self, value):
+        self.value = value
+
+    def __add__(self, other):
+        return Number(self.value + other.value)
+
+n1 = Number(5)
+n2 = Number(10)
+
+result = n1 + n2
+print(result.value)</pre>
+                <pre class="output">15</pre>
+              </div>
+              <p><code>n1 + n2</code> is translated into <code>n1.__add__(n2)</code>. It returns a <i>new</i> <code>Number</code> object whose value is 15.</p>
+              <h4><code>__str__</code>: what <code>print()</code> shows</h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Student:
+    def __init__(self, name):
+        self.name = name
+
+    def __str__(self):
+        return "Student: " + self.name
+
+print(Student("Ana"))</pre>
+                <pre class="output">Student: Ana</pre>
+              </div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b><code>__str__</code> must return a string</b><p>Do not use <code>print()</code> inside <code>__str__</code>. Return the text. Returning a non-string raises <code>TypeError</code> when Python tries to display it.</p></div></div>
+              <h4><code>__eq__</code> and <code>__len__</code></h4>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Point:
+    def __init__(self, x):
+        self.x = x
+
+    def __eq__(self, other):
+        return self.x == other.x
+
+print(Point(1) == Point(1))
+
+class Playlist:
+    def __init__(self, songs):
+        self.songs = songs
+
+    def __len__(self):
+        return len(self.songs)
+
+print(len(Playlist(["A", "B", "C"])))</pre>
+                <pre class="output">True
+3</pre>
+              </div>
+              <p class="small muted">Without <code>__add__</code>, using <code>+</code> on custom objects raises <code>TypeError: unsupported operand type(s)</code>. Without <code>__eq__</code>, two different objects usually compare as <code>False</code> even if their data matches.</p>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.4</span><div><h3>Abstraction: show WHAT, hide HOW</h3><p>You use the buttons; you do not need the ATM's source code</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Abstraction:</b> hiding implementation details and showing only the essential features of an object. You know <i>what</i> something does without needing to know <i>how</i> it works internally.</div>
+              <p>At an ATM, you press Withdraw, enter an amount, and receive cash. You do not need to understand the bank's database or the machine's internal logic.</p>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Abstraction = show WHAT, hide HOW.</b></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Do not confuse it with encapsulation</b><p>Abstraction hides <b>complexity</b> behind a simple interface. Encapsulation <b>protects data</b> by controlling access. ATM buttons are abstraction; the locked cash vault is encapsulation.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.5</span><div><h3>Abstract classes and the <code>abc</code> module</h3><p>A class that cannot be instantiated directly</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Abstract class:</b> a class that cannot be directly instantiated. It defines a contract that child classes must fulfill. Python implements this with the <code>abc</code> module.</div>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">from abc import ABC, abstractmethod
+
+class Shape(ABC):
+
+    @abstractmethod
+    def area(self):
+        pass
+
+class Circle(Shape):
+    def area(self):
+        return 3.14 * 5 * 5
+
+c = Circle()
+print(c.area())</pre>
+                <pre class="output">78.5</pre>
+              </div>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+                <tbody>
+                  <tr><td><code>ABC</code></td><td>Abstract Base Class — the parent that marks the contract</td></tr>
+                  <tr><td><code>@abstractmethod</code></td><td>Marks a method that child classes must implement</td></tr>
+                  <tr><td><b>Abstract class</b></td><td>Cannot be instantiated directly</td></tr>
+                  <tr><td><b>Concrete class</b></td><td>Implements all required abstract methods and can be instantiated</td></tr>
+                  <tr><td><b>Contract</b></td><td>The set of methods every child promises to provide</td></tr>
+                </tbody>
+              </table></div>
+              <p><code>Circle</code> is concrete because it implements <code>area()</code>. <code>Shape</code> is abstract because it leaves <code>area()</code> unfinished.</p>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">from abc import ABC, abstractmethod
+
+class Shape(ABC):
+    @abstractmethod
+    def area(self):
+        pass
+
+s = Shape()</pre>
+                <pre class="output">TypeError</pre>
+                <div class="code-caption"><b>Why:</b> <code>Shape</code> is abstract and has an unimplemented abstract method, so Python refuses to create an object from it.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.6</span><div><h3>Concrete classes and incomplete children</h3><p>The contract must be fulfilled</p></div></div>
+            <div class="note-body">
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Circle(Shape):
+    def area(self):
+        return 78.5
+
+class Square(Shape):
+    pass</pre>
+                <div class="code-caption"><b>Result:</b> <code>Circle()</code> works. <code>Square()</code> raises <code>TypeError</code> because <code>Square</code> still has an unimplemented abstract method, so it remains abstract.</div>
+              </div>
+              <div class="callout tip"><svg class="icon"><use href="#i-check"/></svg><div><b>Abstract classes can still contain concrete code</b><p>An abstract class may have normal methods and attributes. Only the methods marked <code>@abstractmethod</code> must be overridden. The abstract class can also provide shared code that all children reuse.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Remember the import</b><p><code>from abc import ABC, abstractmethod</code>. The class must inherit from <code>ABC</code> (or use the <code>ABCMeta</code> metaclass); otherwise <code>@abstractmethod</code> alone will not enforce the contract.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">9.7</span><div><h3>Abstraction vs. encapsulation + rapid recall</h3><p>The comparison question almost writes itself</p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Abstraction</th><th>Encapsulation</th></tr></thead>
+                <tbody>
+                  <tr><td>Hides complexity</td><td>Protects data</td></tr>
+                  <tr><td>Focuses on <i>what</i> an object does</td><td>Focuses on protecting internal data</td></tr>
+                  <tr><td>Uses abstract classes and methods</td><td>Uses private attributes, getters, and setters</td></tr>
+                  <tr><td>Simplifies usage</td><td>Controls access</td></tr>
+                  <tr><td>ATM buttons</td><td>Locked cash vault</td></tr>
+                </tbody>
+              </table></div>
+              <details class="recall"><summary>Name the three ways to achieve polymorphism.</summary><div class="recall-body"><p>Method overriding, duck typing, and operator overloading.</p></div></details>
+              <details class="recall"><summary>What error appears if you instantiate an abstract class?</summary><div class="recall-body"><p><code>TypeError</code> — Python will not instantiate a class with unimplemented abstract methods.</p></div></details>
+              <details class="recall"><summary>Which dunder method defines <code>+</code>? Which one defines <code>print()</code> output?</summary><div class="recall-body"><p><code>__add__</code> defines <code>+</code>; <code>__str__</code> controls the printable text.</p></div></details>
+              <details class="recall"><summary>Why is <code>Circle</code> concrete but <code>Shape</code> abstract?</summary><div class="recall-body"><p><code>Circle</code> implements the required <code>area()</code> method, so it can be instantiated. <code>Shape</code> leaves it abstract, so it cannot.</p></div></details>
+              <details class="recall"><summary>Does duck typing require inheritance?</summary><div class="recall-body"><p>No. The object only needs the method or behavior the code uses.</p></div></details>
+            </div>
+          </div>
+
+          <div class="module-foot">
+            <div class="row">
+              <button class="btn btn-sm reviewed-btn" data-reviewed="m9"><svg class="icon"><use href="#i-check"/></svg> Mark module reviewed</button>
+              <button class="btn btn-sm" data-quiz="quiz-m9"><svg class="icon"><use href="#i-quiz"/></svg> Quiz me on Module 9</button>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm btn-ghost" data-module-nav="prev"><svg class="icon"><use href="#i-arrow-left"/></svg> Module 8</button>
+              <button class="btn btn-sm btn-primary" data-module-nav="next">Module 10 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 10 -->
+        <article class="module-view" id="module-m10" data-module="m10" style="--mod-color:var(--m10);--mod-soft:var(--m10-soft)">
+          <div class="module-hero">
+            <div>
+              <div class="eyebrow">Module 10</div>
+              <h2>Class Relationships</h2>
+              <p>Who knows whom, who owns what, and who is only borrowing an object for one method call. Four relationships, one decision tree.</p>
+              <div class="module-meta"><span class="chip cyan">★★★★ study priority</span><span class="chip">7 sections</span><span class="chip">10-question quiz</span></div>
+            </div>
+            <div class="hero-badge"><b>10</b><span>Relationships</span></div>
+            <span class="module-num">10</span>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.1</span><div><h3>Association: “knows”</h3><p>Two objects work together, but neither owns the other</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Association:</b> a relationship where two objects know or work with each other, but neither owns the other. Both can exist independently.</div>
+              <p>A teacher knows their students; students know their teacher. If the class ends, both people still exist.</p>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Teacher:
+    def __init__(self, name):
+        self.name = name
+
+class Student:
+    def __init__(self, name, teacher):
+        self.name = name
+        self.teacher = teacher
+
+teacher = Teacher("Mr. Cruz")
+student = Student("Ana", teacher)
+
+print(student.teacher.name)</pre>
+                <pre class="output">Mr. Cruz</pre>
+              </div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Association = knows or works with.</b><p>Teacher ↔ Student, Doctor ↔ Patient. The object is stored as an attribute, but there is no whole-part ownership.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.2</span><div><h3>Aggregation: “has,” parts can survive</h3><p>A weak whole-part relationship</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Aggregation:</b> a whole-part relationship where the parts can exist independently of the whole. The whole <i>has</i> parts, but does not own their lifetime.</div>
+              <p>A team has players. If the team disbands, the players still exist and can join another team.</p>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Player:
+    def __init__(self, name):
+        self.name = name
+
+class Team:
+    def __init__(self, player):
+        self.player = player
+
+p1 = Player("Ana")
+team = Team(p1)
+
+print(team.player.name)</pre>
+                <pre class="output">Ana</pre>
+              </div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Aggregation = has parts, but parts can live independently.</b><p>Team &amp; Player, Playlist &amp; Song. The part is usually passed into the whole from outside.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.3</span><div><h3>Composition: “owns”</h3><p>A strong whole-part relationship</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Composition:</b> a strong whole-part relationship where the whole owns its parts. The parts are conceptually tied to the whole's lifetime.</div>
+              <p>A house has rooms. The rooms are parts of that house; if the house is destroyed, those rooms go with it.</p>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Room:
+    def __init__(self, name):
+        self.name = name
+
+class House:
+    def __init__(self):
+        self.room = Room("Bedroom")
+
+house = House()
+print(house.room.name)</pre>
+                <pre class="output">Bedroom</pre>
+              </div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Composition = owns parts.</b><p>House &amp; Room, Order &amp; OrderLine. The part is usually created inside the whole, and its lifetime is tied to the whole.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Aggregation vs. composition</b><p>Ask: <b>Can the part exist independently?</b> Yes → aggregation. No (or it is created and owned inside) → composition. Both are “has-a” relationships; ownership and lifetime are the difference.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.4</span><div><h3>Dependency: “uses temporarily”</h3><p>The object is needed for one method, not stored</p></div></div>
+            <div class="note-body">
+              <div class="definition"><b>Dependency:</b> a relationship where one class temporarily uses another object inside a method. The used object is not stored as an attribute.</div>
+              <p>A cashier uses a printer to print a receipt but does not permanently own or store the printer.</p>
+              <div class="code-wrap">
+                <div class="code-top"><span></span><span></span><span></span><em>python</em></div>
+                <pre class="code">class Printer:
+    def print_receipt(self):
+        print("Printing receipt")
+
+class Cashier:
+    def checkout(self, printer):
+        printer.print_receipt()
+
+printer = Printer()
+cashier = Cashier()
+
+cashier.checkout(printer)</pre>
+                <pre class="output">Printing receipt</pre>
+              </div>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>Dependency = uses temporarily.</b><p>Cashier &amp; Printer, Cashier &amp; Calculator. The printer arrives as a method parameter and is not saved with <code>self.printer = printer</code>.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.5</span><div><h3>The comparison table</h3><p>Memorize keyword, ownership, lifetime, and UML</p></div></div>
+            <div class="note-body">
+              <div class="table-wrap"><table>
+                <thead><tr><th>Relationship</th><th>Keyword</th><th>Example</th><th>Object lifetime</th><th>UML symbol</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Dependency</b></td><td>Uses</td><td>Cashier &amp; Printer</td><td>Independent; temporary</td><td>Dashed arrow</td></tr>
+                  <tr><td><b>Association</b></td><td>Knows</td><td>Teacher &amp; Student</td><td>Independent</td><td>Straight line</td></tr>
+                  <tr><td><b>Aggregation</b></td><td>Has</td><td>Team &amp; Player</td><td>Parts can exist independently</td><td>Hollow diamond ◇</td></tr>
+                  <tr><td><b>Composition</b></td><td>Owns</td><td>House &amp; Room</td><td>Parts owned by the whole</td><td>Filled diamond ◆</td></tr>
+                </tbody>
+              </table></div>
+              <h4>Weakest → strongest</h4>
+              <div class="callout memory"><svg class="icon"><use href="#i-bulb"/></svg><div><b>DEPENDENCY → ASSOCIATION → AGGREGATION → COMPOSITION</b><p>The relationship gets stronger as ownership and lifetime dependency increase.</p></div></div>
+              <div class="callout exam"><svg class="icon"><use href="#i-alert"/></svg><div><b>UML reminder</b><p>The diamond is on the <b>whole</b> side. <b>Hollow</b> diamond = <b>aggregation</b>. <b>Filled</b> diamond = <b>composition</b>. Dependency uses a <b>dashed arrow</b>; association is a <b>straight line</b>.</p></div></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.6</span><div><h3>The three-question decision tree</h3><p>Use this on every identification item</p></div></div>
+            <div class="note-body">
+              <div class="grid grid-3">
+                <div class="cram-box"><h3>1 · Stored?</h3><p>Is the other object stored in an attribute?</p><p><b>No → Dependency.</b><br>Yes → continue.</p></div>
+                <div class="cram-box"><h3>2 · Part?</h3><p>Is it a part of the other object (a has-a relationship)?</p><p><b>No → Association.</b><br>Yes → continue.</p></div>
+                <div class="cram-box"><h3>3 · Independent?</h3><p>Can the part exist independently of the whole?</p><p><b>Yes → Aggregation.</b><br><b>No → Composition.</b></p></div>
+              </div>
+              <h4>Examples to memorize</h4>
+              <div class="table-wrap"><table class="table-compact">
+                <thead><tr><th>Pair</th><th>Answer</th><th>Why</th></tr></thead>
+                <tbody>
+                  <tr><td>Teacher and Student</td><td>Association</td><td>They know each other; neither owns the other</td></tr>
+                  <tr><td>Doctor and Patient</td><td>Association</td><td>Professional relationship, independent lifetimes</td></tr>
+                  <tr><td>Team and Player</td><td>Aggregation</td><td>Players can exist without the team</td></tr>
+                  <tr><td>Playlist and Song</td><td>Aggregation</td><td>Songs can exist without the playlist</td></tr>
+                  <tr><td>House and Room</td><td>Composition</td><td>Rooms are owned parts of the house</td></tr>
+                  <tr><td>Order and OrderLine</td><td>Composition</td><td>Order lines belong to that order</td></tr>
+                  <tr><td>Cashier and Printer</td><td>Dependency</td><td>The printer is used temporarily in a method</td></tr>
+                  <tr><td>Cashier and Calculator</td><td>Dependency</td><td>Temporary tool, not stored</td></tr>
+                </tbody>
+              </table></div>
+            </div>
+          </div>
+
+          <div class="note">
+            <div class="note-head"><span class="note-kicker">10.7</span><div><h3>Traps and rapid recall</h3><p>Where students lose easy points</p></div></div>
+            <div class="note-body">
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>“Has-a” is not enough</b><p>Both aggregation and composition are has-a. The tie-breaker is whether the part can exist independently and who controls its lifetime.</p></div></div>
+              <div class="callout trap"><svg class="icon"><use href="#i-alert"/></svg><div><b>Stored vs. temporary</b><p>If the object is only a parameter inside a method and is not assigned to <code>self</code>, it is dependency, not association.</p></div></div>
+              <details class="recall"><summary>Weakest to strongest: what is the order?</summary><div class="recall-body"><p>Dependency → Association → Aggregation → Composition.</p></div></details>
+              <details class="recall"><summary>Which relationship uses a filled diamond?</summary><div class="recall-body"><p>Composition. Hollow diamond = aggregation.</p></div></details>
+              <details class="recall"><summary>A playlist stores song objects passed in from outside. What relationship is it?</summary><div class="recall-body"><p>Aggregation — the playlist has songs, but the songs can exist independently.</p></div></details>
+              <details class="recall"><summary>A cashier receives a calculator in <code>checkout(calculator)</code> and does not store it. What relationship?</summary><div class="recall-body"><p>Dependency — temporary use inside a method.</p></div></details>
+            </div>
+          </div>
+
+          <div class="module-foot">
+            <div class="row">
+              <button class="btn btn-sm reviewed-btn" data-reviewed="m10"><svg class="icon"><use href="#i-check"/></svg> Mark module reviewed</button>
+              <button class="btn btn-sm" data-quiz="quiz-m10"><svg class="icon"><use href="#i-quiz"/></svg> Quiz me on Module 10</button>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm btn-ghost" data-module-nav="prev"><svg class="icon"><use href="#i-arrow-left"/></svg> Module 9</button>
+              <button class="btn btn-sm btn-primary" data-page="mock"><svg class="icon"><use href="#i-exam"/></svg> Take a mock exam</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULES_PLACEHOLDER -->
+
+      </section>
+
+      <!-- ============ PRACTICE ============ -->
+      <section class="page" id="page-practice">
+        <div class="page-head">
+          <div><div class="eyebrow">Practice</div><h1>Quiz yourself</h1><p>Ten questions per module, plus a mixed set. Instant feedback and a full explanation after every answer.</p></div>
+          <button class="btn btn-sm" data-page="progress"><svg class="icon"><use href="#i-chart"/></svg> My scores</button>
+        </div>
+        <div id="practice-hub"></div>
+      </section>
+
+      <!-- ============ MOCK ============ -->
+      <section class="page" id="page-mock">
+        <div class="page-head">
+          <div><div class="eyebrow">Exam simulation</div><h1>Mock exams</h1><p>Timed, no feedback until submission, with a question palette and flags. Each attempt draws a fresh, balanced mix.</p></div>
+          <span class="chip amber"><svg class="icon" style="width:13px;height:13px"><use href="#i-clock"/></svg> Target: 75%</span>
+        </div>
+        <div id="mock-hub"></div>
+        <div class="card card-pad mt-2">
+          <div class="split">
+            <div><h3 style="margin:0">Exam-day checklist</h3><p class="small muted" style="margin:.15rem 0 0">Before you submit, check these habits.</p></div>
+            <svg class="icon" style="width:22px;height:22px;color:var(--accent)"><use href="#i-target"/></svg>
+          </div>
+          <div class="grid grid-2 mt-2">
+            <ul class="small" style="margin:0;padding-left:1.2rem"><li>Read the whole question; watch for <b>NOT</b> and “except”.</li><li>Trace code line by line before choosing an output.</li><li>For relationships, ask: stored? part? independent?</li></ul>
+            <ul class="small" style="margin:0;padding-left:1.2rem"><li>Skip and flag hard items; do not lose time.</li><li>Check for <code>super()</code>, underscores, and decorators.</li><li>When unsure, eliminate two choices first.</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ QUIZ RUNNER ============ -->
+      <section class="page" id="page-quiz">
+        <div class="quiz-shell" id="quiz-stage"></div>
+      </section>
+
+      <!-- ============ FLASHCARDS ============ -->
+      <section class="page" id="page-cards">
+        <div class="page-head">
+          <div><div class="eyebrow">Active recall</div><h1>Flashcards</h1><p>Click the card to flip. Say the answer out loud before you flip — recognition is not the same as recall.</p></div>
+          <button class="btn btn-sm" id="cards-reset"><svg class="icon"><use href="#i-shuffle"/></svg> Reset deck</button>
+        </div>
+        <div class="deck-bar">
+          <div class="chips" id="deck-filters"></div>
+          <div class="deck-progress"><span id="deck-label">0 / 48 mastered</span><span class="bar"><i id="deck-bar" style="width:0"></i></span></div>
+        </div>
+        <div class="flash-stage">
+          <div class="flash-card" id="flash-card" role="button" tabindex="0" aria-pressed="false" aria-label="Flashcard — click or press Space to flip">
+            <div class="flash-face front" id="flash-front"></div>
+            <div class="flash-face back" id="flash-back"></div>
+          </div>
+          <div class="flash-controls">
+            <button class="btn" id="flash-again"><svg class="icon"><use href="#i-arrow-left"/></svg> Still learning</button>
+            <button class="btn btn-ghost" id="flash-shuffle"><svg class="icon"><use href="#i-shuffle"/></svg> Shuffle</button>
+            <button class="btn btn-accent" id="flash-got"><svg class="icon"><use href="#i-check"/></svg> Got it</button>
+          </div>
+          <div class="flash-meta">
+            <span id="flash-counter">Card 1 of 48</span>
+            <span class="row"><kbd>Space</kbd> flip <kbd>1</kbd> again <kbd>2</kbd> got it</span>
+          </div>
+          <div class="flash-stats mt-2" style="justify-content:center">
+            <span class="flash-stat">Got it: <b id="flash-known">0</b></span>
+            <span class="flash-stat">Still learning: <b id="flash-learning">48</b></span>
+            <span class="flash-stat">Deck: <b id="flash-deck-name">All modules</b></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ DRILLS ============ -->
+      <section class="page" id="page-drills">
+        <div class="page-head">
+          <div><div class="eyebrow">Trace the code</div><h1>Output drills</h1><p>This is the skill that separates memorizers from programmers. Predict the output first, then reveal it.</p></div>
+          <span class="chip accent">24 snippets</span>
+        </div>
+        <div class="deck-bar"><div class="chips" id="drill-filters"></div></div>
+        <div class="drill-grid" id="drill-grid"></div>
+      </section>
+
+      <!-- ============ CRAM ============ -->
+      <section class="page" id="page-cram">
+        <div class="page-head">
+          <div><div class="eyebrow">Last minute</div><h1>The one-page cram sheet</h1><p>If you only have 20 minutes left, read this. Then do the Quick 10.</p></div>
+          <button class="btn btn-sm" id="cram-print"><svg class="icon"><use href="#i-print"/></svg> Print / save PDF</button>
+        </div>
+        <div class="cram-sheet" id="cram-sheet">
+          <div class="cram-print-note">OOP Final Exam Reviewer · Modules 5–10 · Keep this page for the last 20 minutes.</div>
+          <div class="split"><div><h2 style="border:0;margin:0">OOP in 25 facts</h2><p class="small muted" style="margin:.2rem 0 0">Everything your exam is most likely to ask.</p></div><span class="chip violet">Modules 5–10</span></div>
+
+          <h2>1 · The non-negotiable definitions</h2>
+          <div class="cram-grid">
+            <div class="cram-box"><h3>Class vs. object</h3><p><b>Class</b> = blueprint. <b>Object</b> = actual instance created from it. <code>s = Student()</code> creates an object.</p></div>
+            <div class="cram-box"><h3>Attribute vs. method</h3><p><b>Attribute</b> = data the object <i>has</i>. <b>Method</b> = action the object <i>does</i>.</p></div>
+            <div class="cram-box"><h3><code>__init__</code> and <code>self</code></h3><p><code>__init__</code> runs automatically when an object is created. <code>self</code> refers to the current object.</p></div>
+            <div class="cram-box"><h3>State · behavior · identity</h3><p><b>State</b> = stored data. <b>Behavior</b> = methods. <b>Identity</b> = what makes each object unique.</p></div>
+          </div>
+
+          <h2>2 · Access modifiers and properties</h2>
+          <div class="cram-grid">
+            <div class="cram-box"><h3>The underscore ladder</h3><p><code>self.name</code> = public · <code>self._name</code> = protected by convention · <code>self.__name</code> = private (name-mangled).</p></div>
+            <div class="cram-box"><h3>Name mangling</h3><p><code>self.__id</code> inside class <code>Student</code> becomes <code>self._Student__id</code>. Outside access to <code>s.__id</code> raises <code>AttributeError</code>.</p></div>
+            <div class="cram-box"><h3>Property pattern</h3><p><code>@property</code> makes a getter read like an attribute: <code>s.grade</code>, no parentheses. <code>@grade.setter</code> makes it assignable with validation.</p></div>
+            <div class="cram-box"><h3>Read-only property</h3><p>Getter but no setter. Assigning to it raises <code>AttributeError</code>. A bad setter value usually raises <code>ValueError</code>.</p></div>
+          </div>
+
+          <h2>3 · Inheritance and the four pillars</h2>
+          <div class="cram-grid">
+            <div class="cram-box"><h3>Inheritance syntax</h3><p><code>class Child(Parent):</code>. The child gets the parent's attributes and methods. <code>super().__init__()</code> runs the parent constructor.</p></div>
+            <div class="cram-box"><h3>Override vs. extend</h3><p><b>Override</b> = replace the parent method. <b>Extend</b> = call <code>super().method()</code>, then add behavior.</p></div>
+            <div class="cram-box"><h3>Four pillars</h3><p><b>Encapsulation = protect. Abstraction = hide. Inheritance = reuse. Polymorphism = many forms.</b></p></div>
+            <div class="cram-box"><h3>IS-A vs. HAS-A</h3><p>Inheritance is <b>IS-A</b> (Dog is an Animal). Aggregation/composition are <b>HAS-A</b> (House has Rooms).</p></div>
+          </div>
+
+          <h2>4 · Polymorphism, abstraction, dunders</h2>
+          <div class="cram-grid">
+            <div class="cram-box"><h3>Polymorphism</h3><p>Same call, different behavior. Three routes: overriding, duck typing, operator overloading.</p></div>
+            <div class="cram-box"><h3>Duck typing</h3><p>“If it walks like a duck and quacks like a duck...” The object just needs the method; no shared parent required.</p></div>
+            <div class="cram-box"><h3>Dunder methods</h3><p><code>__init__</code> initialize · <code>__str__</code> print text · <code>__add__</code> + · <code>__eq__</code> == · <code>__len__</code> len().</p></div>
+            <div class="cram-box"><h3>Abstract class</h3><p><code>class Shape(ABC):</code> with <code>@abstractmethod</code>. Direct instantiation raises <code>TypeError</code>. A concrete child must implement every abstract method.</p></div>
+          </div>
+
+          <h2>5 · Class relationships</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Relationship</th><th>Keyword</th><th>Example</th><th>Lifetime</th><th>UML</th></tr></thead>
+              <tbody>
+                <tr><td><b>Dependency</b></td><td>uses temporarily</td><td>Cashier &amp; Printer</td><td>Independent; not stored</td><td>Dashed arrow</td></tr>
+                <tr><td><b>Association</b></td><td>knows</td><td>Teacher &amp; Student</td><td>Independent</td><td>Straight line</td></tr>
+                <tr><td><b>Aggregation</b></td><td>has (weak ownership)</td><td>Team &amp; Player</td><td>Parts can exist alone</td><td>Hollow diamond ◇</td></tr>
+                <tr><td><b>Composition</b></td><td>owns</td><td>House &amp; Room</td><td>Parts tied to whole</td><td>Filled diamond ◆</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small"><b>Weakest → strongest:</b> Dependency → Association → Aggregation → Composition.</p>
+          <p class="small"><b>Decision tree:</b> Stored in an attribute? No = <b>Dependency</b>. Is it a part? No = <b>Association</b>. Can the part exist independently? Yes = <b>Aggregation</b>; No = <b>Composition</b>.</p>
+
+          <h2>6 · Functions and scope (Module 5)</h2>
+          <div class="cram-grid">
+            <div class="cram-box"><h3>Arguments</h3><p>Positional, keyword, default, <code>*args</code> (tuple), <code>**kwargs</code> (dictionary). A parameter is in the definition; an argument is at the call.</p></div>
+            <div class="cram-box"><h3>Return vs. print</h3><p><code>return</code> sends a usable value back and ends the function. <code>print</code> only displays. No return → <code>None</code>.</p></div>
+            <div class="cram-box"><h3>LEGB</h3><p><b>L</b>ocal → <b>E</b>nclosing → <b>G</b>lobal → <b>B</b>uilt-in. Python stops at the first match.</p></div>
+            <div class="cram-box"><h3>Modules &amp; packages</h3><p>Module = one <code>.py</code> file. Package = folder of modules with <code>__init__.py</code>. <code>if __name__ == "__main__":</code> runs only on direct execution.</p></div>
+          </div>
+
+          <h2>7 · Errors to recognize</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Error</th><th>Typical cause</th></tr></thead>
+              <tbody>
+                <tr><td><code>AttributeError</code></td><td>Accessing <code>s.__private</code>, or assigning to a read-only property</td></tr>
+                <tr><td><code>ValueError</code></td><td>A setter rejected an invalid value</td></tr>
+                <tr><td><code>TypeError</code></td><td>Instantiating an abstract class, or using <code>+</code> without <code>__add__</code></td></tr>
+                <tr><td><code>NameError</code> / <code>UnboundLocalError</code></td><td>A name was never defined, or a local was used before assignment</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout memory mt-3"><svg class="icon"><use href="#i-bulb"/></svg><div><b>If you remember only one sentence</b><p>A class is a blueprint; an object is an instance; encapsulation protects; inheritance reuses; polymorphism changes behavior; abstraction hides the how; relationships describe who knows, owns, or temporarily uses whom.</p></div></div>
+        </div>
+      </section>
+
+      <!-- ============ PROGRESS ============ -->
+      <section class="page" id="page-progress">
+        <div class="page-head">
+          <div><div class="eyebrow">Dashboard</div><h1>My progress</h1><p>Saved in this browser only. No account, no cloud, no tracking.</p></div>
+          <button class="btn btn-sm btn-danger" id="reset-progress"><svg class="icon"><use href="#i-trash"/></svg> Reset everything</button>
+        </div>
+        <div class="card progress-hero">
+          <div class="ring" id="progress-ring" style="--pct:0"><div class="ring-inner"><b id="progress-ring-num">0%</b><span>ready</span></div></div>
+          <div>
+            <h2 id="readiness-title">Let's build your readiness.</h2>
+            <p id="readiness-copy">Review a module or take a quiz to start. Readiness blends notes, quizzes, flashcards, and mock exams.</p>
+            <div class="readiness-breakdown" id="progress-breakdown"></div>
+          </div>
+        </div>
+
+        <div class="progress-cols">
+          <div class="card card-pad">
+            <div class="split"><h3 style="margin:0">Study checklist</h3><span class="chip" id="check-count">0 / 16</span></div>
+            <p class="small muted">Tick modules as you finish them. The rest update automatically from your scores.</p>
+            <div class="checklist mt-2" id="checklist"></div>
+          </div>
+          <div class="card card-pad">
+            <div class="split"><h3 style="margin:0">Score history</h3><span class="chip" id="history-count">0 attempts</span></div>
+            <p class="small muted">Your last 20 practice and mock attempts.</p>
+            <div id="history-wrap"><div class="history-empty">No attempts yet. Start with a module quiz.</div></div>
+            <div class="export-row">
+              <button class="btn btn-sm" id="export-progress"><svg class="icon"><use href="#i-download"/></svg> Export progress</button>
+              <button class="btn btn-sm btn-ghost" data-page="practice">Take a quiz</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-pad mt-2">
+          <h3>What to do next</h3>
+          <div id="next-steps" class="grid grid-3 mt-2"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span><b>OOP Final Reviewer</b> · Python Modules 5–10 · Unofficial study aid</span>
+      <span>Works offline · Progress stays in your browser · <button class="btn btn-sm btn-ghost" id="footer-print" style="padding:0;min-height:0;display:inline;color:var(--accent)">Print / save PDF</button></span>
+    </footer>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <h3 id="modal-title">Confirm</h3>
+  <p id="modal-copy"></p>
+  <div class="modal-actions">
+    <button class="btn btn-sm" id="modal-cancel">Cancel</button>
+    <button class="btn btn-sm btn-primary" id="modal-ok">Confirm</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><div style="padding:1rem;margin:1rem;border:1px solid #b42318;border-radius:10px;background:#fee4e2;color:#7a1a12"><b>JavaScript is off.</b> The study notes and cram sheet still work, but quizzes, flashcards, and progress tracking need JavaScript enabled.</div></noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
